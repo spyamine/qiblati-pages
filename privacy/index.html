@@ -14,12 +14,13 @@
     <a href="../"><img src="../icon.png" alt=""></a>
     <a href="../" class="brand">Qiblati <span>قبلتي</span></a>
   </header>
-  <p class="updated">Last updated · 11 November 2026</p>
+  <p class="updated">Last updated · 24 December 2026</p>
   <h1>Privacy policy</h1>
-  <p class="lede">Qiblati is a free Qibla and prayer-times app. It has no account, no ads, no analytics and no server of its own. We don't collect any personal data: what the app needs stays on your device.</p>
+  <p class="lede">Qiblati is a free Qibla and prayer-times app. It has no account, no ads and no server of its own. Your location, your city and the prayers you mark are never sent to us. The app can share usage statistics, but only if you agree.</p>
 
   <!-- Keep in sync with the app (spyamine/qiblati): its only network calls are Apple's reverse
-       geocoding (CLGeocoder) and the monthly habous.gov.ma prayer-time table. -->
+       geocoding (CLGeocoder), the monthly habous.gov.ma prayer-time table and, after a yes, PostHog
+       (Analytics.swift: the events, and the list of properties that may leave the phone). -->
 
   <h2>Location</h2>
   <p>Qiblati uses your location, while the app is open, to work out the direction of the Kaaba and your prayer times. These calculations happen on your device.</p>
@@ -38,8 +39,22 @@
   <h2>Settings</h2>
   <p>Your preferences (language, prayer method, sounds and so on) are stored on your device, and in your device backups like any app's settings.</p>
 
+  <h2 id="statistics">Usage statistics, only if you agree</h2>
+  <p>The app asks once whether you want to share usage statistics. Until you say yes, nothing is recorded or sent, and the app works the same either way. We use them only to see what to improve.</p>
+  <p>If you agree, the app sends:</p>
+  <ul>
+    <li>that the app was opened, and which parts of it you use (for example the Qibla, the sky or the settings)</li>
+    <li>whether the Qibla was found, in which view, roughly how long it took, and whether the compass was precise</li>
+    <li>whether notifications, prayer alerts and location access are on, without the location itself</li>
+    <li>the app's language and version, the iOS version, whether it runs on an iPhone or an iPad, and whether it is a test version</li>
+    <li>the time of each event, and a random identifier created for this purpose, which doesn't contain your name or any account</li>
+  </ul>
+  <p>It never sends your location, your city, your prayer calculation method, the names of your rooms, camera images, or anything about which prayers you marked.</p>
+  <p>The statistics are processed for us by <a href="https://posthog.com/privacy">PostHog</a>, on servers in the European Union. Like any server, PostHog's sees your network address when the app connects; we ask it not to work out a place from that address. We don't sell the statistics, use them for advertising, or follow you across other apps and websites.</p>
+  <p>To stop, open Settings in the app and turn off “Share usage statistics”. The random identifier and anything not sent yet are then deleted from your device. Statistics already sent carry no name, so we can't tell which ones are yours.</p>
+
   <h2>Children</h2>
-  <p>Qiblati collects no personal data from anyone, including children.</p>
+  <p>Qiblati doesn't ask anyone, including children, for their name, contact details or any other information about who they are.</p>
 
   <h2>Contact</h2>
   <p>Questions about privacy: <a href="mailto:hello@natadabar.com?subject=Qiblati%20privacy">hello@natadabar.com</a>. If this policy changes, we'll update this page and its date.</p>
