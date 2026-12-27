@@ -14,30 +14,32 @@
     <a href="../"><img src="../icon.png" alt=""></a>
     <a href="../" class="brand">Qiblati <span>قبلتي</span></a>
   </header>
-  <p class="updated">Last updated · 24 December 2026</p>
+  <p class="updated">Last updated · 27 December 2026</p>
   <h1>Privacy policy</h1>
-  <p class="lede">Qiblati is a free Qibla and prayer-times app. It has no account, no ads and no server of its own. Your location, your city and the prayers you mark are never sent to us. The app can share usage statistics, but only if you agree.</p>
+  <p class="lede">Qiblati is a free Qibla and prayer-times app. This policy covers the apps for iPhone, iPad and Android. Qiblati has no account, no ads and no server of its own. Your location, your city and the prayers you mark are never sent to us. The app can share usage statistics, but only if you agree.</p>
 
-  <!-- Keep in sync with the app (spyamine/qiblati): its only network calls are Apple's reverse
-       geocoding (CLGeocoder), the monthly habous.gov.ma prayer-time table and, after a yes, PostHog
+  <!-- Keep in sync with the app (spyamine/qiblati): its only network calls are the reverse
+       geocoding of the system (CLGeocoder, Android Geocoder), the monthly habous.gov.ma prayer-time table and, after a yes, PostHog
        (Analytics.swift: the events, and the list of properties that may leave the phone). -->
 
   <h2>Location</h2>
   <p>Qiblati uses your location, while the app is open, to work out the direction of the Kaaba and your prayer times. These calculations happen on your device.</p>
-  <p>To show the name of your city, the app asks Apple's map service (the standard iOS geocoder) which place your coordinates belong to. Apple handles that request under its own privacy policy. Qiblati doesn't send your location anywhere else and doesn't store it outside your device.</p>
+  <p>To show the name of your city, the app asks the phone's own place-name service which place your coordinates belong to: Apple's on iPhone and iPad, and on most Android phones Google's. Apple or Google handles that request under its own privacy policy. Qiblati doesn't send your location anywhere else. The last place is kept on your device only, for prayer times.</p>
+  <p>You can refuse the location permission, or withdraw it later in your phone's settings.</p>
 
   <h2>Camera</h2>
-  <p>The camera view uses Apple's ARKit to place the Kaaba in your surroundings. The image is processed on your device in real time. Qiblati never records, saves or uploads photos or video.</p>
-  <p>If you save a room, the app keeps a map of the room's visual features (an ARKit world map) on your device so it can recognise the room later. It isn't a photo, and it never leaves your device. Deleting the room, or the app, removes it.</p>
+  <p>The camera view places the Kaaba in your surroundings, with Apple's ARKit on iPhone and iPad and with Google Play Services for AR on Android. The image is processed on your device in real time. Qiblati never records, saves or uploads photos or video.</p>
+  <p>On Android, this application runs on <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play Services for AR</a> (ARCore), which is provided by Google and governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>On iPhone and iPad, if you save a room, the app keeps a map of the room's visual features (an ARKit world map) on your device so it can recognise the room later. It isn't a photo, and it never leaves your device. Deleting the room, or the app, removes it.</p>
 
   <h2>Prayer times in Morocco</h2>
   <p>In Morocco, Qiblati downloads the monthly table of official prayer times from the website of the Ministry of Habous and Islamic Affairs. The request only names the month; it contains no location or personal data. Like any website, the Ministry's server sees your network address.</p>
 
   <h2>Notifications</h2>
-  <p>Prayer and Qibla-day reminders are scheduled on your device by iOS. Nothing is sent to a server.</p>
+  <p>Prayer and Qibla-day reminders are scheduled on your device by its system. Nothing is sent to a server.</p>
 
   <h2>Settings</h2>
-  <p>Your preferences (language, prayer method, sounds and so on) are stored on your device, and in your device backups like any app's settings.</p>
+  <p>Your preferences (language, prayer method, sounds and so on) are stored on your device. On iPhone and iPad they are also in your device backups, like any app's settings; on Android the app is left out of backups.</p>
 
   <h2 id="statistics">Usage statistics, only if you agree</h2>
   <p>The app asks once whether you want to share usage statistics. Until you say yes, nothing is recorded or sent, and the app works the same either way. We use them only to see what to improve.</p>
@@ -46,7 +48,7 @@
     <li>that the app was opened, and which parts of it you use (for example the Qibla, the sky or the settings)</li>
     <li>whether the Qibla was found, in which view, roughly how long it took, and whether the compass was precise</li>
     <li>whether notifications, prayer alerts and location access are on, without the location itself</li>
-    <li>the app's language and version, the iOS version, whether it runs on an iPhone or an iPad, and whether it is a test version</li>
+    <li>the app's language and version, the version of iOS or Android, whether it runs on a phone or a tablet, and whether it is a test version</li>
     <li>the time of each event, and a random identifier created for this purpose, which doesn't contain your name or any account</li>
   </ul>
   <p>It never sends your location, your city, your prayer calculation method, the names of your rooms, camera images, or anything about which prayers you marked.</p>
